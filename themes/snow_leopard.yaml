@@ -227,15 +227,28 @@ Snow Leopard:
       position: relative;
       isolation: isolate;
       opacity: 1;
+      --mdc-icon-size: 18px;
       color: #333333;
+    }
+    /* Centre the label in the button */
+    .header:not(.edit-mode .header) ha-tab-group-tab::part(base) {
+      box-sizing: border-box;
+      display: flex;
+      align-items: center;
+      height: calc(var(--header-height) - 1px);
+      padding-top: 0;
+      padding-bottom: 0;
+    }
+    .header:not(.edit-mode .header) ha-tab-group-tab:not(.icon-only)::part(base) {
+      padding-top: 2px;
     }
     .header:not(.edit-mode .header) ha-tab-group-tab::before {
       content: "";
       position: absolute;
       z-index: -1;
       box-sizing: border-box;
-      height: 28px;
-      top: calc(50% - 14px);
+      height: 30px;
+      top: calc((var(--header-height) - 1px) / 2 - 15px);
       left: 3px;
       right: 3px;
       border: 1px solid #757575;
