@@ -171,22 +171,143 @@ Snow Leopard:
     .edit-mode .header {
       background: linear-gradient(#c3cedc, #8f9bab) !important;
     }
+    /* Toolbar buttons: raised, and pushed in while pressed */
+    .action-items ha-icon-button {
+      --ha-icon-button-size: 28px;
+      --ha-icon-button-border-radius: 4px;
+      --mdc-icon-size: 18px;
+      box-sizing: border-box;
+      display: inline-flex;
+      flex: none;
+      justify-content: center;
+      width: 30px;
+      height: 30px;
+      margin: 0 4px;
+      border: 1px solid #757575;
+      border-radius: 5px;
+      color: #333333;
+      background: linear-gradient(#fdfdfd, #e3e3e3 50%, #c6c6c6);
+      box-shadow: 0 1px 0 rgba(255,255,255,0.55), 0 1px 2px rgba(0,0,0,0.25), inset 0 1px 0 #ffffff;
+    }
+    .action-items ha-icon-button:active {
+      --ha-color-fill-neutral-normal-active: transparent;
+      --ha-color-fill-primary-quiet-active: transparent;
+      color: #ffffff;
+      border-color: #4a4a4a;
+      background: linear-gradient(#6a6a6a, #8f8f8f);
+      box-shadow: 0 1px 0 rgba(255,255,255,0.55), inset 0 2px 5px rgba(0,0,0,0.6);
+    }
+    /* Menu and back button */
+    .toolbar > ha-menu-button, .toolbar > ha-icon-button-arrow-prev {
+      --ha-icon-button-size: 28px;
+      --ha-icon-button-border-radius: 5px;
+      --ha-icon-button-border: 1px solid #757575;
+      --ha-icon-button-background: linear-gradient(#ffffff, #e3e3e3 50%, #c6c6c6);
+      --mdc-icon-size: 18px;
+      margin: 0 4px;
+      color: #333333;
+    }
+    .toolbar > ha-menu-button:active, .toolbar > ha-icon-button-arrow-prev:active {
+      --ha-color-fill-neutral-normal-active: transparent;
+      --ha-color-fill-primary-quiet-active: transparent;
+      --ha-icon-button-border: 1px solid #4a4a4a;
+      --ha-icon-button-background: linear-gradient(#4f4f4f, #727272 20%, #8f8f8f);
+      color: #ffffff;
+    }
+    /* Room for the notification dot on the corner */
+    .toolbar > ha-menu-button {
+      padding: 12px 10px;
+      margin: 0 -6px;
+    }
+    /* View tabs: raised buttons, the current one stays pushed in */
     .header:not(.edit-mode .header) ha-tab-group {
       --ha-tab-indicator-color: transparent;
     }
     .header:not(.edit-mode .header) ha-tab-group-tab {
+      position: relative;
+      isolation: isolate;
       opacity: 1;
+      color: #333333;
     }
-    .header:not(.edit-mode .header) ha-tab-group-tab[active] {
-      background: linear-gradient(transparent 13px, #6f6f6f 13px, #8d8d8d calc(100% - 13px), transparent calc(100% - 13px));
+    .header:not(.edit-mode .header) ha-tab-group-tab::before {
+      content: "";
+      position: absolute;
+      z-index: -1;
+      box-sizing: border-box;
+      height: 28px;
+      top: calc(50% - 14px);
+      left: 3px;
+      right: 3px;
+      border: 1px solid #757575;
+      border-radius: 5px;
+      background: linear-gradient(#fdfdfd, #e3e3e3 50%, #c6c6c6);
+      box-shadow: 0 1px 0 rgba(255,255,255,0.55), 0 1px 2px rgba(0,0,0,0.25), inset 0 1px 0 #ffffff;
+    }
+    .header:not(.edit-mode .header) ha-tab-group-tab[active],
+    .header:not(.edit-mode .header) ha-tab-group-tab:active {
       --ha-tab-active-text-color: #ffffff;
+      color: #ffffff;
       text-shadow: 0 -1px 0 rgba(0,0,0,0.5);
+    }
+    .header:not(.edit-mode .header) ha-tab-group-tab[active]::before,
+    .header:not(.edit-mode .header) ha-tab-group-tab:active::before {
+      border-color: #4a4a4a;
+      background: linear-gradient(#6a6a6a, #8f8f8f);
+      box-shadow: 0 1px 0 rgba(255,255,255,0.55), inset 0 2px 5px rgba(0,0,0,0.6);
     }
 
   card-mod-top-app-bar-fixed: |
     .top-app-bar {
       background: linear-gradient(#d4d4d4, #a9a9a9) !important;
       text-shadow: 0 1px 0 rgba(255,255,255,0.6);
+    }
+    ::slotted(ha-icon-button) {
+      --ha-icon-button-size: 28px;
+      --ha-icon-button-border-radius: 4px;
+      --mdc-icon-size: 18px;
+      box-sizing: border-box;
+      display: inline-flex;
+      flex: none;
+      justify-content: center;
+      width: 30px;
+      height: 30px;
+      margin: 0 4px;
+      border: 1px solid #757575;
+      border-radius: 5px;
+      color: #333333;
+      background: linear-gradient(#fdfdfd, #e3e3e3 50%, #c6c6c6);
+      box-shadow: 0 1px 0 rgba(255,255,255,0.55), 0 1px 2px rgba(0,0,0,0.25), inset 0 1px 0 #ffffff;
+    }
+    ::slotted(ha-icon-button:active) {
+      --ha-color-fill-neutral-normal-active: transparent;
+      --ha-color-fill-primary-quiet-active: transparent;
+      color: #ffffff;
+      border-color: #4a4a4a;
+      background: linear-gradient(#6a6a6a, #8f8f8f);
+      box-shadow: 0 1px 0 rgba(255,255,255,0.55), inset 0 2px 5px rgba(0,0,0,0.6);
+    }
+    /* Menu and back button */
+    ::slotted(ha-menu-button), ::slotted(ha-icon-button-arrow-prev), ::slotted(ha-dropdown),
+    .row ha-menu-button, .row ha-icon-button-arrow-prev {
+      --ha-icon-button-size: 28px;
+      --ha-icon-button-border-radius: 5px;
+      --ha-icon-button-border: 1px solid #757575;
+      --ha-icon-button-background: linear-gradient(#ffffff, #e3e3e3 50%, #c6c6c6);
+      --mdc-icon-size: 18px;
+      margin: 0 4px;
+      color: #333333;
+    }
+    ::slotted(ha-menu-button:active), ::slotted(ha-icon-button-arrow-prev:active), ::slotted(ha-dropdown:active),
+    .row ha-menu-button:active, .row ha-icon-button-arrow-prev:active {
+      --ha-color-fill-neutral-normal-active: transparent;
+      --ha-color-fill-primary-quiet-active: transparent;
+      --ha-icon-button-border: 1px solid #4a4a4a;
+      --ha-icon-button-background: linear-gradient(#4f4f4f, #727272 20%, #8f8f8f);
+      color: #ffffff;
+    }
+    ::slotted(ha-menu-button), .row ha-menu-button {
+      padding: 12px 10px;
+      margin: 0 -6px;
     }
 
   card-mod-sidebar: |
@@ -195,6 +316,31 @@ Snow Leopard:
       border-bottom: 1px solid #6b6b6b !important;
       box-shadow: inset 0 1px 0 rgba(255,255,255,0.7);
       text-shadow: 0 1px 0 rgba(255,255,255,0.6);
+    }
+    .menu ha-icon-button {
+      --ha-icon-button-size: 28px;
+      --ha-icon-button-border-radius: 4px;
+      --mdc-icon-size: 18px;
+      box-sizing: border-box;
+      display: inline-flex;
+      flex: none;
+      justify-content: center;
+      width: 30px;
+      height: 30px;
+      margin: 0 4px;
+      border: 1px solid #757575;
+      border-radius: 5px;
+      color: #333333;
+      background: linear-gradient(#fdfdfd, #e3e3e3 50%, #c6c6c6);
+      box-shadow: 0 1px 0 rgba(255,255,255,0.55), 0 1px 2px rgba(0,0,0,0.25), inset 0 1px 0 #ffffff;
+    }
+    .menu ha-icon-button:active {
+      --ha-color-fill-neutral-normal-active: transparent;
+      --ha-color-fill-primary-quiet-active: transparent;
+      color: #ffffff;
+      border-color: #4a4a4a;
+      background: linear-gradient(#6a6a6a, #8f8f8f);
+      box-shadow: 0 1px 0 rgba(255,255,255,0.55), inset 0 2px 5px rgba(0,0,0,0.6);
     }
     ha-list-item-button.selected {
       --sidebar-selected-icon-color: #ffffff;
