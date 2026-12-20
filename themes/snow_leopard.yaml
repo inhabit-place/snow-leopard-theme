@@ -1,0 +1,256 @@
+# Snow Leopard for Home Assistant
+# A theme in the style of Mac OS X 10.6 (2009).
+#
+# Works on its own. With card-mod 4 (HACS) loaded as a frontend module you also
+# get the metal gradients, the blue sidebar selection and the window title bars.
+
+Snow Leopard:
+  card-mod-theme: Snow Leopard
+
+  # ---------------------------------------------------------------- Desktop
+  # The picture is config/www/snow-leopard/aurora.jpg. The gradients below it
+  # are a fallback that shows if the picture is missing.
+  lovelace-background: >-
+    url("/local/snow-leopard/aurora.jpg") center / cover no-repeat fixed,
+    radial-gradient(ellipse 60% 22% at 22% 62%, rgba(226,120,214,0.60), transparent) fixed,
+    radial-gradient(ellipse 75% 16% at 70% 44%, rgba(150,120,246,0.65), transparent) fixed,
+    radial-gradient(ellipse 45% 40% at 88% 78%, rgba(74,134,226,0.60), transparent) fixed,
+    radial-gradient(ellipse 55% 45% at 45% 104%, rgba(190,90,200,0.60), transparent) fixed,
+    linear-gradient(160deg, #150f33 0%, #33205f 38%, #553a91 62%, #27275f 100%) fixed
+  # Text that sits directly on the desktop
+  sl-desktop-text-color: "#ffffff"
+  sl-desktop-link-color: "#bcd8ff"
+  ha-heading-card-title-color: "#ffffff"
+  ha-heading-card-subtitle-color: "rgba(255,255,255,0.8)"
+
+  # ---------------------------------------------------------------- Fonts
+  ha-font-family-body: "'Lucida Grande', 'Lucida Sans Unicode', 'Lucida Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif"
+  ha-font-family-heading: "var(--ha-font-family-body)"
+  ha-font-family-longform: "var(--ha-font-family-body)"
+  ha-font-family-code: "Menlo, Monaco, Consolas, monospace"
+  ha-card-header-font-size: "14px"
+  ha-font-weight-medium: "500"
+
+  # ---------------------------------------------------------------- Base colours
+  primary-color: "#2f6fc9"
+  accent-color: "#d9541e"
+  rgb-primary-color: "47, 111, 201"
+  rgb-accent-color: "217, 84, 30"
+  primary-text-color: "#1a1a1a"
+  secondary-text-color: "#5a5a5a"
+  text-primary-color: "#ffffff"
+  disabled-text-color: "#9a9a9a"
+  rgb-primary-text-color: "26, 26, 26"
+  rgb-secondary-text-color: "90, 90, 90"
+  divider-color: "rgba(0,0,0,0.16)"
+  outline-color: "rgba(0,0,0,0.25)"
+  outline-hover-color: "rgba(0,0,0,0.45)"
+  primary-background-color: "#ededed"
+  secondary-background-color: "#dfe3e8"
+  card-background-color: "#ffffff"
+  rgb-card-background-color: "255, 255, 255"
+  clear-background-color: "#ffffff"
+  scrollbar-thumb-color: "#6f9fdc"
+  error-color: "#d0281e"
+  warning-color: "#e69a12"
+  success-color: "#2f9e2b"
+  info-color: "#2f6fc9"
+
+  # Aqua blue scale used by buttons, switches and inputs
+  ha-color-primary-05: "#06172f"
+  ha-color-primary-10: "#0a264e"
+  ha-color-primary-20: "#123f80"
+  ha-color-primary-30: "#1d58a8"
+  ha-color-primary-40: "#2f6fc9"
+  ha-color-primary-50: "#4a8ade"
+  ha-color-primary-60: "#6ea5ea"
+  ha-color-primary-70: "#96bff2"
+  ha-color-primary-80: "#bfd9f8"
+  ha-color-primary-90: "#dceafc"
+  ha-color-primary-95: "#edf4fe"
+
+  # ---------------------------------------------------------------- Palette
+  red-color: "#e0382e"
+  orange-color: "#f08a1d"
+  deep-orange-color: "#e8601c"
+  amber-color: "#f0a30a"
+  yellow-color: "#f5c518"
+  green-color: "#3aa832"
+  light-green-color: "#7cc142"
+  teal-color: "#1f9c92"
+  cyan-color: "#27a5c9"
+  light-blue-color: "#4a9be8"
+  blue-color: "#2f6fc9"
+  indigo-color: "#4650b8"
+  purple-color: "#8a52c4"
+  deep-purple-color: "#5f3aa8"
+  pink-color: "#d94f95"
+  state-icon-color: "#4d6c94"
+
+  # ---------------------------------------------------------------- Toolbar
+  app-header-background-color: "#bdbdbd"
+  app-header-text-color: "#222222"
+  app-header-border-bottom: "1px solid #6b6b6b"
+  app-header-edit-background-color: "#8f9bab"
+  app-header-edit-text-color: "#111111"
+  app-header-selection-bar-color: "#2f6fc9"
+  app-theme-color: "#bdbdbd"
+  bar-box-shadow: "0 2px 6px rgba(0,0,0,0.35)"
+
+  # ---------------------------------------------------------------- Sidebar
+  sidebar-background-color: "#dbe1e8"
+  sidebar-menu-button-background-color: "#bdbdbd"
+  sidebar-menu-button-text-color: "#222222"
+  sidebar-text-color: "#1a1a1a"
+  sidebar-icon-color: "#5b6b80"
+  sidebar-selected-text-color: "#1d58a8"
+  sidebar-selected-icon-color: "#1d58a8"
+
+  # ---------------------------------------------------------------- Cards
+  ha-card-background: "linear-gradient(#ffffff, #f4f4f4)"
+  ha-card-border-radius: "6px"
+  ha-card-border-width: "1px"
+  ha-card-border-color: "rgba(0,0,0,0.38)"
+  ha-card-box-shadow: "0 4px 12px rgba(0,0,0,0.35), inset 0 1px 0 #ffffff"
+  ha-badge-border-radius: "18px"
+  ha-border-radius-sm: "3px"
+  ha-border-radius-md: "5px"
+  ha-border-radius-lg: "6px"
+  ha-border-radius-xl: "8px"
+  ha-border-radius-2xl: "8px"
+  ha-border-radius-3xl: "8px"
+  ha-section-border-radius: "8px"
+
+  # ---------------------------------------------------------------- Dialogs
+  ha-dialog-surface-background: "#ededed"
+  ha-dialog-border-radius: "8px"
+  dialog-box-shadow: "0 0 0 1px rgba(0,0,0,0.35), 0 18px 50px rgba(0,0,0,0.55)"
+  mdc-dialog-scrim-color: "rgba(0,0,0,0.25)"
+  ha-dialog-scrim-backdrop-filter: "none"
+  ha-bottom-sheet-surface-background: "#ededed"
+  ha-bottom-sheet-border-radius: "8px"
+  ha-tooltip-background-color: "#ffffc7"
+  ha-tooltip-text-color: "#1a1a1a"
+  ha-tooltip-border-radius: "0"
+
+  # ---------------------------------------------------------------- Aqua controls
+  ha-switch-background-color: "#c4c4c4"
+  ha-switch-background-color-hover: "#b8b8b8"
+  ha-switch-border-color: "#8a8a8a"
+  ha-switch-checked-background-color: "#4a8ade"
+  ha-switch-checked-background-color-hover: "#3f7fd4"
+  ha-switch-checked-border-color: "#1d58a8"
+  ha-switch-thumb-background-color: "#f2f2f2"
+  ha-switch-thumb-border-color: "#8a8a8a"
+  ha-switch-checked-thumb-background-color: "#f2f2f2"
+  ha-switch-checked-thumb-border-color: "#5d7fae"
+  ha-switch-thumb-box-shadow: "0 1px 2px rgba(0,0,0,0.45), inset 0 8px 0 rgba(255,255,255,0.9)"
+
+  # ---------------------------------------------------------------- Inputs
+  input-fill-color: "#ffffff"
+  input-disabled-fill-color: "#f0f0f0"
+  input-ink-color: "#1a1a1a"
+  input-label-ink-color: "#5a5a5a"
+  input-idle-line-color: "#8e8e8e"
+  input-hover-line-color: "#2f6fc9"
+  input-outlined-idle-border-color: "#9a9a9a"
+  input-outlined-hover-border-color: "#2f6fc9"
+  # Table rows striped like a Finder list
+  table-header-background-color: "#e4e4e4"
+  table-row-background-color: "#ffffff"
+  table-row-alternative-background-color: "#edf3fe"
+
+  # ================================================================ card-mod
+  # Everything below is ignored if card-mod is not installed.
+  card-mod-root: |
+    .header {
+      background: linear-gradient(#d4d4d4, #a9a9a9) !important;
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.7), 0 1px 4px rgba(0,0,0,0.4) !important;
+      text-shadow: 0 1px 0 rgba(255,255,255,0.6);
+    }
+    .edit-mode .header {
+      background: linear-gradient(#c3cedc, #8f9bab) !important;
+    }
+    .header:not(.edit-mode .header) ha-tab-group {
+      --ha-tab-indicator-color: transparent;
+    }
+    .header:not(.edit-mode .header) ha-tab-group-tab {
+      opacity: 1;
+    }
+    .header:not(.edit-mode .header) ha-tab-group-tab[active] {
+      background: linear-gradient(transparent 13px, #6f6f6f 13px, #8d8d8d calc(100% - 13px), transparent calc(100% - 13px));
+      --ha-tab-active-text-color: #ffffff;
+      text-shadow: 0 -1px 0 rgba(0,0,0,0.5);
+    }
+
+  card-mod-top-app-bar-fixed: |
+    .top-app-bar {
+      background: linear-gradient(#d4d4d4, #a9a9a9) !important;
+      text-shadow: 0 1px 0 rgba(255,255,255,0.6);
+    }
+
+  card-mod-sidebar: |
+    .menu {
+      background: linear-gradient(#d4d4d4, #a9a9a9) !important;
+      border-bottom: 1px solid #6b6b6b !important;
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.7);
+      text-shadow: 0 1px 0 rgba(255,255,255,0.6);
+    }
+    ha-list-item-button.selected {
+      --sidebar-selected-icon-color: #ffffff;
+      background: linear-gradient(#5f97d9, #1f5cae) !important;
+      box-shadow: inset 0 1px 0 #7fb0e6;
+      text-shadow: 0 1px 1px rgba(0,0,0,0.45);
+    }
+    ha-list-item-button.selected::before {
+      display: none;
+    }
+
+  # Gel buttons in entity rows
+  card-mod-row: |
+    ha-button {
+      --ha-button-box-shadow: inset 0 17px 0 rgba(255,255,255,0.22), inset 0 -7px 9px rgba(255,255,255,0.28), inset 0 0 0 1px rgba(0,0,0,0.28);
+    }
+
+  # The title row of an Entities card becomes a window title bar with the three lights
+  card-mod-card: |
+    .container .title, .container .content, .text-only {
+      text-shadow: 0 1px 3px rgba(0,0,0,0.75);
+    }
+    .text-only {
+      --primary-text-color: var(--sl-desktop-text-color);
+      --markdown-link-color: var(--sl-desktop-link-color);
+    }
+    ha-button {
+      --ha-button-box-shadow: inset 0 17px 0 rgba(255,255,255,0.22), inset 0 -7px 9px rgba(255,255,255,0.28), inset 0 0 0 1px rgba(0,0,0,0.28);
+    }
+    .card-header ha-switch, .card-header hui-entities-toggle {
+      position: absolute;
+      right: 6px;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+    .card-header {
+      box-sizing: border-box;
+      height: 30px;
+      min-height: 30px;
+      padding: 0 64px !important;
+      margin: 0 0 8px;
+      line-height: 29px !important;
+      font-size: 13px !important;
+      letter-spacing: 0 !important;
+      text-align: center;
+      justify-content: center !important;
+      position: relative;
+      border-bottom: 1px solid #7a7a7a;
+      border-radius: 5px 5px 0 0;
+      text-shadow: 0 1px 0 rgba(255,255,255,0.6);
+      background:
+        radial-gradient(circle at 15px 11px, rgba(255,255,255,0.85) 1.5px, transparent 3px),
+        radial-gradient(circle at 35px 11px, rgba(255,255,255,0.85) 1.5px, transparent 3px),
+        radial-gradient(circle at 55px 11px, rgba(255,255,255,0.85) 1.5px, transparent 3px),
+        radial-gradient(circle at 15px 14px, #ee5a50 5px, #9c2b25 5.5px, transparent 6.5px),
+        radial-gradient(circle at 35px 14px, #f6bd3b 5px, #a87718 5.5px, transparent 6.5px),
+        radial-gradient(circle at 55px 14px, #67c244 5px, #3a7d22 5.5px, transparent 6.5px),
+        linear-gradient(#dcdcdc, #b2b2b2);
+    }
