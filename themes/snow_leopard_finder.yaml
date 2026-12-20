@@ -157,8 +157,19 @@ Snow Leopard Finder:
   card-mod-root: |
     .header {
       background: linear-gradient(#d4d4d4, #a9a9a9) !important;
-      box-shadow: inset 0 1px 0 rgba(255,255,255,0.7), 0 1px 4px rgba(0,0,0,0.4) !important;
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.7) !important;
       text-shadow: 0 1px 0 rgba(255,255,255,0.6);
+    }
+    /* Shadow under the bar; the sidebar continues it */
+    .header::after {
+      content: "";
+      position: absolute;
+      top: 100%;
+      left: 0;
+      right: 0;
+      height: 4px;
+      pointer-events: none;
+      background: linear-gradient(rgba(0,0,0,0.28), transparent);
     }
     .edit-mode .header {
       background: linear-gradient(#c3cedc, #8f9bab) !important;
@@ -262,8 +273,22 @@ Snow Leopard Finder:
     }
 
   card-mod-top-app-bar-fixed: |
+    .top-app-bar::after {
+      content: "";
+      position: absolute;
+      top: 100%;
+      left: 0;
+      right: 0;
+      height: 4px;
+      pointer-events: none;
+      background: linear-gradient(rgba(0,0,0,0.28), transparent);
+    }
+    .top-app-bar:not(.has-sub-row) .row {
+      border-bottom: 1px solid #6b6b6b !important;
+    }
     .top-app-bar {
       background: linear-gradient(#d4d4d4, #a9a9a9) !important;
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.7) !important;
       text-shadow: 0 1px 0 rgba(255,255,255,0.6);
     }
     ::slotted(ha-icon-button) {
@@ -316,7 +341,20 @@ Snow Leopard Finder:
     }
 
   card-mod-sidebar: |
+    /* One pixel wider, to cover the line between the sidebar and the page.
+       The line is drawn again below the top bar only. */
+    :host {
+      width: calc(100% + 1px) !important;
+      --sl-bar: calc(var(--header-height) + var(--safe-area-inset-top, 0px));
+      background-image:
+        linear-gradient(rgba(0,0,0,0.28), transparent),
+        linear-gradient(#a9b1ba, #a9b1ba);
+      background-repeat: no-repeat;
+      background-size: 100% 4px, 1px calc(100% - var(--sl-bar));
+      background-position: 0 var(--sl-bar), right var(--sl-bar);
+    }
     .menu {
+      width: 100% !important;
       background: linear-gradient(#d4d4d4, #a9a9a9) !important;
       border-bottom: 1px solid #6b6b6b !important;
       box-shadow: inset 0 1px 0 rgba(255,255,255,0.7);
