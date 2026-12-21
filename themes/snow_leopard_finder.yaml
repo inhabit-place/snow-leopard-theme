@@ -476,6 +476,14 @@ Snow Leopard Finder:
 
   # The title row of an Entities card becomes a window title bar with the three lights
   card-mod-card: |
+    /* mini-graph-card: no frame around the min and max numbers */
+    .graph__labels > span {
+      background: rgba(251,251,251,0.75) !important;
+      box-shadow: none !important;
+      border-radius: 3px !important;
+      padding: 0 3px !important;
+      color: var(--secondary-text-color);
+    }
     /* Prism purifier card: make room for all five mode buttons */
     .prism-card .presets:has(.pr:nth-child(4)) { flex: 1 1 100%; gap: 4px; }
     .prism-card .presets:has(.pr:nth-child(4)) .pr { padding: 8px 4px; }
