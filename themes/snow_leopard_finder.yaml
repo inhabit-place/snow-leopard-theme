@@ -476,6 +476,13 @@ Snow Leopard Finder:
 
   # The title row of an Entities card becomes a window title bar with the three lights
   card-mod-card: |
+    /* Energy cards: no frame around the total in the title bar */
+    .card-header hui-energy-graph-chip {
+      --divider-color: transparent;
+      --ha-space-1: 0px;
+      --ha-font-size-m: 13px;
+      --ha-font-weight-medium: 400;
+    }
     /* mini-graph-card: no frame around the min and max numbers */
     .graph__labels > span {
       background: rgba(251,251,251,0.75) !important;
